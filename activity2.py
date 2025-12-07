@@ -1,0 +1,8 @@
+try:
+    num = int(input("enter the number:"))
+    print(num)
+
+
+
+except ValueError:
+    print("Error")
